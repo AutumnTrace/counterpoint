@@ -26,12 +26,12 @@
     "media": "npm run build && node scripts/capture-media.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^24.19.2",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
     "fast-check": "^4.11.0",
     "gifenc": "^1.0.3",
     "pngjs": "^7.0.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
